@@ -22,9 +22,7 @@ capacity_bytes = num("Capacity (bytes)", 0)
 st.subheader("SMART Attributes")
 
 col1, col2 = st.columns(2)
-
-with col1:
-    with col1:
+ with col1:
         smart_1_normalized = num("SMART 1 Normalized", 0)
         smart_1_raw = num("SMART 1 Raw", 0)
         smart_3_normalized = num("SMART 3 Normalized", 0)
