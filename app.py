@@ -97,12 +97,12 @@ if st.button("🔍 Predict", use_container_width=True):
     }
 
     try:
-        response = requests.post(
-            API_URL,
-            json=payload,
-            timeout=15,
-            headers={"ngrok-skip-browser-warning": "true"}
-        )
+       response = requests.post(
+    API_URL,
+    json=payload,
+    timeout=15,
+    headers={"ngrok-skip-browser-warning": "true"}
+)
         result = response.json()
 
         prediction = result["prediction"]
